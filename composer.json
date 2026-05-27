@@ -1,0 +1,23 @@
+{
+  "name": "readyshare/sdk",
+  "description": "Official PHP SDK for the ReadyShare Secure Partitioned Cloud Storage Network",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Shreyash Chaturvedi",
+      "email": "Shreyash70019@gmail.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "ReadyShare\\": "src/"
+    }
+  }
+}
